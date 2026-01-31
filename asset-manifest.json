@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/control-diario/static/css/main.3b71cc2a.css",
+    "main.js": "/control-diario/static/js/main.6176fa26.js",
+    "static/js/453.f99c68bf.chunk.js": "/control-diario/static/js/453.f99c68bf.chunk.js",
+    "static/media/power.png": "/control-diario/static/media/power.a2e561d0587da5d70deb.png",
+    "index.html": "/control-diario/index.html",
+    "main.3b71cc2a.css.map": "/control-diario/static/css/main.3b71cc2a.css.map",
+    "main.6176fa26.js.map": "/control-diario/static/js/main.6176fa26.js.map",
+    "453.f99c68bf.chunk.js.map": "/control-diario/static/js/453.f99c68bf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.6176fa26.js"
+  ]
+}
